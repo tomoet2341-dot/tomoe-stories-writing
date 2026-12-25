@@ -1,0 +1,15 @@
+{
+  "name": "tomoe-stories",
+  "owner": {
+    "name": "ともえ"
+  },
+  "description": "ともえのストーリーズ原稿づくりプラグイン",
+  "plugins": [
+    {
+      "name": "tomoe-stories-writing",
+      "version": "0.2.6",
+      "description": "日常の出来事・感情・理由から価値観を整理し、自分の言葉でストーリーズ原稿を作る試作版",
+      "source": "./plugins/tomoe-stories-writing"
+    }
+  ]
+}
