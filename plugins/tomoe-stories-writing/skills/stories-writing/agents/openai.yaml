@@ -1,0 +1,4 @@
+interface:
+  display_name: "ストーリーズ原稿づくり"
+  short_description: "日常や使用経験から、自分の言葉でストーリーズの本文と1枚目を作る"
+  default_prompt: "$stories-writing を使って、今日の出来事から私の言い方でストーリーズ原稿を一緒に作ってください。"
